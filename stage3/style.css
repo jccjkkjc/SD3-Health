@@ -1,0 +1,65 @@
+/* Global Reset */
+html, body {
+    margin: 0; padding: 0;
+    width: 100%; height: 100%;
+    overflow: hidden;
+    background-color: #3c0a0f;
+}
+
+#canvas-holder { position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1; }
+
+/* INTRO OVERLAY - PERFECT CENTER */
+#intro-overlay {
+    position: absolute;
+    top: 50%; 
+    left: 50%; /* Chuyển từ right: 8vw sang left: 50% */
+    transform: translate(-50%, -50%); /* Căn giữa ngang và dọc tuyệt đối */
+    width: 420px;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(227, 192, 153, 0.2);
+    border-radius: 30px;
+    padding: 35px;
+    z-index: 200;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+    transition: all 0.6s ease;
+}
+
+#intro-overlay.hidden { 
+    opacity: 0; 
+    visibility: hidden; 
+    transform: translate(-50%, -50%) scale(0.9); 
+}
+
+.intro-icons { display: flex; justify-content: center; gap: 20px; margin-bottom: 20px; }
+.intro-mini-img { width: 50px; height: auto; filter: drop-shadow(0 5px 10px rgba(0,0,0,0.3)); }
+.intro-title { font-family: "Changa One", sans-serif; color: #f5e664; font-size: 1.8rem; margin-bottom: 20px; letter-spacing: 2px; }
+.intro-text { font-family: "Lexend Deca", sans-serif; color: #e3c099; font-size: 0.9rem; line-height: 1.6; margin-bottom: 12px; }
+.intro-note { font-family: "Changa One", sans-serif; color: #f5e664; font-size: 1rem; margin-top: 15px; margin-bottom: 5px; }
+.intro-subnote { font-family: "Lexend Deca", sans-serif; color: #e3c099; font-size: 0.8rem; font-style: italic; opacity: 0.8; }
+.intro-start-hint { font-family: "Lexend Deca", sans-serif; color: white; font-size: 0.7rem; text-transform: uppercase; margin-top: 30px; opacity: 0.5; letter-spacing: 1px; }
+
+/* Top Left Logo */
+#top-left-logo { position: absolute; top: 3vh; left: 3vw; z-index: 110; }
+#top-left-logo img { width: 50px; height: auto; }
+
+/* Top Right Legend */
+#calorie-legend {
+    position: absolute; top: 3vh; right: 3vw; z-index: 110;
+    background: rgba(0, 0, 0, 0.25); padding: 10px 20px; border-radius: 15px;
+    display: flex; align-items: center; pointer-events: none; min-width: 320px;
+}
+.legend-item { display: flex; align-items: center; width: 100%; }
+.legend-text { font-family: "Changa One", sans-serif; color: #f5e664; font-size: 1.1rem; flex-shrink: 0; }
+.mini-img { width: 28px; margin: 0 8px; flex-shrink: 0; }
+.tomato-row { display: flex; align-items: center; gap: 3px; margin-left: 8px; }
+.tiny-img { width: 14px; height: auto; flex-shrink: 0; }
+
+/* Bottom Buttons */
+#bottom-ui { position: absolute; bottom: 4vh; left: 3vw; right: 3vw; display: flex; justify-content: space-between; z-index: 120; }
+.round-btn { width: 105px; height: 105px; cursor: pointer; background: rgba(255, 255, 255, 0.1); border: 2px solid rgba(255, 255, 255, 0.25); border-radius: 50%; display: flex; justify-content: center; align-items: center; transition: all 0.3s ease; }
+.round-btn:hover { transform: scale(1.1); background: rgba(255, 255, 255, 0.2); border-color: #f5e664;}
+.round-btn img { width: 70%; height: auto; }
+
+canvas { display: block; }

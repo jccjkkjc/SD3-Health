@@ -1,0 +1,33 @@
+Health 
+
+Version: 1.0
+Date: 22/5/2026
+Web Editor: 1.93.1
+
+Description
+
+Health is an interactive generative art experience designed to raise awareness among young adults about the long-term impact of dietary choices on heart health. By simulating the biological consequences of high cholesterol, this project serves as a creative call to action for healthier living.
+
+Scroll down to interact with each art
+
+Stage 1: Interact with "Start" -> Choose audio loudness due to preference -> Choose food option -> Experience arts -> Either "Retry" or scroll down for more.
+
+Stage 2: Scroll mouse wheel to choose food -> Press to interact the food
+
+Stage 3: Choose food icon -> Drag into the cholesterol bulb
+
+
+License
+
+Health is licensed under the GPL 3.0 license. See the LICENSE file for more details.
+
+Credits
+
+Health was created by Do My Phuong, Nguyen Dinh Huong Giang, Nguyen Minh Ngoc as an assignment submission for Digital Media Specialisation 1 at RMIT University.
+
+Contact: 
+
+Email: 
+Do My Phuong: s3878278@rmit.edu.vn
+Nguyen Dinh Huong Giang: s4123184@rmit.edu.vn
+Nguyen Minh Ngoc: s3978119@rmit.edu.vn

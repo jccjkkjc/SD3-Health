@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health - SDG Goal 3</title>
+    
+    <link rel="icon" type="image/png" href="web_logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- p5.js Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fixed Logo (Click to return to Page 1) -->
+    <div id="fixed-logo" onclick="scrollToPage('page1')" title="Back to Home">
+        <img src="Logo Health.png" alt="Health Logo">
+    </div>
+
+    <!-- Background Canvas Holder -->
+    <div id="canvas-bg">
+        <main id="canvas-holder"></main>
+    </div>
+
+    <div class="scroll-container">
+        
+       <!-- PAGE 1: TITLE, QUOTE & CREDITS -->
+        <section id="page1" class="section">
+            <div id="hero-content">
+                <div class="hero-badge">SDG GOAL 3</div>
+                <h1 class="hero-title">Good Health<br>& Well-Being</h1>
+                <div class="hero-divider"></div>
+                <p class="hero-quote">“When you nurture your body, it reciprocates.”<br><span>— Oprah Winfrey</span></p>
+                <div class="hero-credits">
+                    <p>Do My Phuong</p>
+                    <p>Nguyen Minh Ngoc</p>
+                    <p>Nguyen Dinh Huong Giang</p>
+                </div>
+            </div>
+            <div class="scroll-btn-circle" onclick="scrollToPage('page2')">
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: PROJECT OVERVIEW & TARGET AUDIENCE -->
+        <section id="page2" class="section">
+            <div class="overview-wrapper">
+                <div class="overview-card">
+                    <!-- Overview Section -->
+                    <h2 class="overview-title">Project Overview</h2>
+                    <p class="overview-desc">
+                        Explore the visual connection between your diet and cardiovascular health. This interactive piece simulates your body's ecosystem in three stages: from the food you eat, to how it travels through your bloodstream, and finally, its transformation into cholesterol. The ultimate message for our fast-paced lives: <i style="color: #f5e664;">Order lighter. Choose better fats for your heart.</i>
+                    </p>
+                    <p class="overview-keywords">
+                        <strong>Keywords:</strong> Food consumption, cardiovascular health, cholesterol, blood flow, healthy and unhealthy fats, dietary choices, health awareness.
+                    </p>
+
+                    <div class="overview-divider-line"></div>
+
+                    <!-- Target Audience Section -->
+                    <div class="audience-section">
+                        <!-- Left Text Column -->
+                        <div class="audience-text">
+                            <h3>Target Audience</h3>
+                            <p class="audience-subtitle"><i>Raise health awareness among busy young audiences and encourage mindful dietary choices.</i></p>
+                            <ul class="audience-list">
+                                <li>Students aged <strong>18–25</strong> in urban areas (HCMC, Hanoi)</li>
+                                <li>Busy with <strong>academic workload and deadlines</strong></li>
+                                <li>Frequently use <strong>food delivery apps</strong> (GrabFood, ShopeeFood, BeFood)</li>
+                                <li>Prefer <strong>fast, convenient, affordable meals</strong></li>
+                                <li>Often consume <strong>high-fat food</strong></li>
+                                <li>Have <strong>limited time to cook or plan meals</strong></li>
+                                <li>Low awareness of <strong>cardiovascular health</strong> and <strong>cholesterol risks</strong></li>
+                                <li>Tend to <strong>overlook long-term health impacts</strong></li>
+                                <li>Influenced by <strong>digital platforms and visual appeal</strong></li>
+                                <li>Open to <strong>simple, practical lifestyle changes</strong></li>
+                            </ul>
+                        </div>
+                        <!-- Right Image Column -->
+                        <div class="audience-image">
+                            <img src="target-audience.jpg" alt="Target Audience">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="scroll-btn-circle" onclick="scrollToPage('page3')">
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: INTRODUCTION & STAGES -->
+        <section id="page3" class="section">
+            <div class="content-wrapper">
+                <div id="intro-overlay-p2">
+                    <div class="intro-content">
+                        <p class="intro-text-large">
+                            In the next 3 pages, you will get to interact with the 3 Artworks, that explore the relationship between food consumption's impact on cardiovascular health.
+                        </p>
+                        <div class="stages-list">
+                            <p>Stage 1: Digestive System</p>
+                            <p>Stage 2: Bloodstream</p>
+                            <p>Stage 3: Cholesterol Level</p>
+                        </div>
+                        <p class="intro-text-small">
+                            Through this, we aiming to raise health awareness among busy young audiences, the work encourages mindful dietary choices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-btn-circle" onclick="scrollToPage('page4')">
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: STAGE 1 -->
+        <section id="page4" class="section empty-red stage-layout">
+            <div class="stage-info">
+                <h2>Stage 1: Digestive System</h2>
+                <p>Good food heals; junk food disrupts. See how a single slice of pizza can harm your gut and heart compared to meals that build good fats. Click the foods to see the reactions.<br><br>
+                <i>Warning: High cholesterol sparks a chain reaction—causing high blood pressure, blurred vision, and a racing heart.</i></p>
+            </div>
+            <div class="art-frame">
+                <iframe data-src="./stage1/index.html" src="" title="Stage 1: Digestive System"></iframe>
+            </div>
+            <div class="scroll-btn-circle" onclick="scrollToPage('page5')">
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: STAGE 2 -->
+        <section id="page5" class="section empty-red stage-layout">
+            <div class="stage-info">
+                <h2>Stage 2: Bloodstream</h2>
+                <p>Experiment with different foods to see how they travel through your system. Choose between healthy and unhealthy fats to discover their real-time impact on your bloodstream and body.</p>
+            </div>
+            
+            <div class="art-frame">
+                <!-- Đã gắn link stage 2 vào đây -->
+                <iframe data-src="./stage2/index.html" src="" title="Stage 2: Bloodstream"></iframe>
+            </div>
+
+            <div class="scroll-btn-circle" onclick="scrollToPage('page6')">
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- PAGE 6: STAGE 3 -->
+        <section id="page6" class="section empty-red stage-layout">
+            <div class="stage-info">
+                <h2>Stage 3: Cholesterol Level</h2>
+                <p>Watch the absorption. Nutritious foods clear blood lipids, while junk foods leave toxic fatty deposits—clogging arteries and triggering stroke risks.</p>
+            </div>
+            <div class="art-frame">
+                <iframe data-src="./stage3/index.html" src="" title="Stage 3: Cholesterol Level"></iframe>
+            </div>
+            <div class="scroll-btn-circle" onclick="scrollToPage('page7')">
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- PAGE 7: FINAL PAGE (CTA & CONTACT) -->
+        <section id="page7" class="section final-section">
+            <div class="cta-massive">
+                <h2 class="cta-subtitle">The Choice Is Yours</h2>
+                <h1 class="cta-main-text">Order lighter.<br>Choose better fats for your heart.</h1>
+            </div>
+            <div class="footer-contact">
+                <h3 class="contact-title">CREATORS</h3>
+                <div class="creators-list">
+                    <p>Do My Phuong <span>(s3878278)</span></p>
+                    <p>Nguyen Minh Ngoc <span>(s3978119)</span></p>
+                    <p>Nguyen Dinh Huong Giang <span>(s4123184)</span></p>
+                </div>
+            </div>
+            <div class="scroll-btn-circle back-to-top" onclick="scrollToPage('page1')">
+                <div class="arrow-up"></div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="sketch.js"></script>
+    <script>
+        // PAGE SCROLL FUNCTION
+        function scrollToPage(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // AUTO PLAY/PAUSE IFRAME TO STOP AUDIO WHEN SCROLLING AWAY
+        document.addEventListener("DOMContentLoaded", function() {
+            let options = { root: document.querySelector('.scroll-container'), rootMargin: '0px', threshold: 0.5 };
+            let observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    let iframe = entry.target.querySelector('iframe');
+                    if (iframe && iframe.getAttribute('data-src')) {
+                        if (entry.isIntersecting) {
+                            // Load Iframe when viewing this section
+                            if (!iframe.src || iframe.src === window.location.href || iframe.src === "about:blank") {
+                                iframe.src = iframe.getAttribute('data-src');
+                            }
+                        } else {
+                            // Clear Iframe to completely stop audio when scrolling away
+                            iframe.src = "about:blank";
+                        }
+                    }
+                });
+            }, options);
+
+            // Observe all sections
+            document.querySelectorAll('.section').forEach(section => { observer.observe(section); });
+        });
+    </script>
+</body>
+</html>

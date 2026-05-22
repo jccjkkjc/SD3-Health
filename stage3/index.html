@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health - SDG Goal 3</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- p5.js Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <!-- Intro Overlay - CĂN GIỮA MÀN HÌNH -->
+    <div id="intro-overlay">
+        <div class="intro-icons">
+            <img src="pizza.png" class="intro-mini-img" alt="pizza">
+            <img src="tomato.png" class="intro-mini-img" alt="tomato">
+        </div>
+        <div class="intro-content">
+            <h2 class="intro-title">HOW TO START</h2>
+            <p class="intro-text">Choose a food item from the buttons below to release it into the cholesterol level.</p>
+            <p class="intro-text">Click and drag the food into the central cholesterol area to observe the biological impact.</p>
+            
+            <p class="intro-note">Critical Balance: x1 Pizza = x10 Tomatoes</p>
+            <p class="intro-subnote">(good, (or) bad impact on cholesterol level)</p>
+            
+            <p class="intro-start-hint">Select a food below to start your experiment</p>
+        </div>
+    </div>
+
+    <!-- Top Left Logo -->
+    <div id="top-left-logo">
+        <img src="Logo%20Health.png" alt="Health Logo">
+    </div>
+
+    <!-- Top Right Legend -->
+    <div id="calorie-legend">
+        <div class="legend-item">
+            <span class="legend-text">x1</span>
+            <img src="pizza.png" class="mini-img" alt="pizza">
+            <span class="legend-text">= x10</span>
+            <div class="tomato-row">
+                <img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t"><img src="tomato.png" class="tiny-img" alt="t">
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Buttons -->
+    <div id="bottom-ui">
+        <div class="round-btn" id="pizza-btn"><img src="pizza.png" alt="Pizza"></div>
+        <div class="round-btn" id="tomato-btn"><img src="tomato.png" alt="Tomato"></div>
+    </div>
+
+    <main id="canvas-holder"></main>
+    <script src="sketch.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+Health 
+
+Version: 1.0
+Date: 23/4/2026
+Web Editor: 1.93.1
+p5.js: v1.11.1
+
+Description
+
+Wise Picky Eater is an interactive generative art experience designed to raise awareness among young adults about the long-term impact of dietary choices on heart health. By simulating the biological consequences of high cholesterol, this project serves as a creative call to action for healthier living.
+
+Press F to enter fullscreen mode
+
+Click fast food (represent unhealthy fats) to experience increasing lipid level
+
+Click healthy food (represent healthy fats) to experience decreasing lipid level
+
+If the lipid level increasing to the highest level -> Experience blurry shaky screen -> Mimicking the same real life symptoms of high cholesterol
+
+Click healthy foods to balance out the lipid level -> Back to clean bloodstream
+
+Installation
+
+Unzip the COMM2754-2026-A2-Health.zip file
+
+Drag folder "code" to VS Code Studio to run the javascript code
+
+Install Live Server plug-in to optimize the art file
+
+Open index.html -> Right click -> Open With Live Server
+
+License
+
+Wise Picky Eater is licensed under the GPL 3.0 license. See the LICENSE file for more details.
+
+Credits
+
+Wise Picky Eater was created by Do My Phuong as an assignment submission for Digital Media Specialisation 1 at RMIT University.
+
+Contact: 
+
+Email: s3878278@rmit.edu.vn

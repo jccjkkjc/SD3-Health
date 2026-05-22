@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wise Picky Eater - Stomach Ecosystem</title>
+
+    <link rel="icon" type="image/png" href="web_logo.png">
+    
+    <!-- Core p5.js libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay-container">
+        <!-- Health Logo moved to Top-Left via CSS -->
+        <img src="logo.png" alt="UN Goal 3 Health Logo" class="corner-logo">
+    </div>
+
+    <!-- Centered CTA message (Hidden by default, shown at the end of the game) -->
+    <div id="cta-text" class="fade-element hidden">
+        <p class="slogan-title">Order lighter. Choose better fats for your heart.</p>
+    </div>
+
+    <!-- p5.js sketch -->
+    <script src="sketch.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background-color: #fffaf5; 
+    font-family: 'Lexend Deca', sans-serif;
+}
+
+/* Layer that sits above the p5.js canvas */
+#overlay-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+    z-index: 10; 
+}
+
+/* Top-Left Logo Styling */
+.corner-logo {
+    position: fixed;
+    top: 30px;   
+    left: 30px; 
+    width: 80px; 
+    height: auto;
+    filter: drop-shadow(0px 0px 8px rgba(255, 255, 255, 1)) 
+            drop-shadow(0px 0px 25px rgba(255, 255, 255, 0.8));
+    pointer-events: auto; 
+    z-index: 20;
+}
+
+/* Animation Classes for JavaScript toggling */
+.fade-element {
+    transition: opacity 0.8s ease-in-out;
+    opacity: 1;
+}
+
+.hidden {
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+/* --- PERFECTLY CENTERED CTA STYLING --- */
+#cta-text {
+    position: fixed;
+    top: 40%; /* Moved up slightly so the button fits well below */
+    left: 0;
+    width: 100%; /* Spans full width to guarantee exact center alignment */
+    text-align: center;
+    transform: translateY(-50%); 
+    z-index: 30;
+    pointer-events: none; 
+}
+
+.slogan-title {
+    font-family: 'Lexend Deca', sans-serif;
+    font-weight: 800;
+    /* Scales smoothly: Minimum 16px, Maximum 45px depending on screen width */
+    font-size: clamp(16px, 3.5vw, 45px); 
+    color: #f6e58d;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6); 
+    white-space: nowrap; /* Forces text to NEVER break into a second line */
+}
+
+/* P5.js Canvas positioning */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1 !important; 
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .corner-logo {
+        width: 60px; 
+        top: 20px;
+        left: 20px;
+    }
+}
